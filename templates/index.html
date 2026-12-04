@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Cache-Control" content="no-store" />
-  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="theme-color" content="#081526" />
   <link rel="manifest" href="/static/manifest.json" />
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,29 +12,31 @@
   <title>汇率换算 Agent（Web）</title>
   <style>
     :root {
-      --bg: #0a0a0a;
-      --panel: rgba(255, 255, 255, 0.04);
-      --panel-strong: rgba(255, 255, 255, 0.06);
-      --border: rgba(255, 255, 255, 0.08);
-      --border-strong: rgba(255, 255, 255, 0.14);
-      --text: #e5e7eb;
-      --text-muted: #9ca3af;
-      --text-dim: #6b7280;
+      --bg: #081526;
+      --panel: rgba(16, 35, 62, 0.74);
+      --panel-strong: rgba(21, 46, 80, 0.88);
+      --border: rgba(56, 189, 248, 0.18);
+      --border-strong: rgba(56, 189, 248, 0.34);
+      --text: #f0f7ff;
+      --text-muted: #9ec0df;
+      --text-dim: #7093b5;
       --accent: #38bdf8;
       --accent-2: #2563eb;
       --accent-cyan: #22d3ee;
+      --accent-gold: #f59e0b;
       --danger: #f87171;
-      --danger-bg: rgba(239, 68, 68, 0.08);
-      --danger-border: rgba(239, 68, 68, 0.35);
+      --danger-bg: rgba(239, 68, 68, 0.12);
+      --danger-border: rgba(239, 68, 68, 0.4);
     }
     * { box-sizing: border-box; }
     html, body { background: var(--bg); }
     body {
       font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
       background:
-        radial-gradient(1200px 800px at 20% -10%, rgba(56, 189, 248, 0.07), transparent 60%),
-        radial-gradient(900px 600px at 100% 10%, rgba(37, 99, 235, 0.07), transparent 60%),
-        var(--bg);
+        radial-gradient(960px 640px at 14% -8%, rgba(14, 165, 233, 0.28), transparent 60%),
+        radial-gradient(880px 560px at 94% 6%, rgba(37, 99, 235, 0.28), transparent 60%),
+        radial-gradient(760px 520px at 56% 104%, rgba(245, 158, 11, 0.14), transparent 62%),
+        linear-gradient(180deg, #0b1c33 0%, #081526 55%, #071120 100%);
       margin: 0;
       padding: 32px 24px;
       color: var(--text);
@@ -115,9 +117,9 @@
       margin: 0;
       text-align: center;
       width: 100%;
-      font-weight: 600;
+      font-weight: 700;
       letter-spacing: 0.08em;
-      background: linear-gradient(135deg, #e5e7eb 25%, #38bdf8 110%);
+      background: linear-gradient(135deg, #ffffff 18%, #38bdf8 72%, #fbbf24 110%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -155,11 +157,11 @@
     .card {
       background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 16px;
       padding: 24px;
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 24px 60px -24px rgba(3, 12, 26, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
     h1 { margin: 0 0 18px; text-align: center; }
     .grid { display: grid; grid-template-columns: 170px 320px 210px; gap: 12px; align-items: center; margin-bottom: 14px; }
@@ -195,7 +197,7 @@
       background: rgba(255, 255, 255, 0.06);
     }
     input:disabled, select:disabled { opacity: 0.55; cursor: not-allowed; }
-    select option { background: #0f1115; color: var(--text); }
+    select option { background: #0d1e36; color: var(--text); }
     .right-field { justify-self: center; width: 170px; text-align: center; }
     .combo { position: relative; width: 100%; min-width: 0; overflow: visible; z-index: 5; }
     .combo input { display: block; width: 100%; box-sizing: border-box; padding-right: 40px; }
